@@ -160,7 +160,7 @@ measured → signed proof → oracle (policy) → on-chain state
                                         ↓
         Recommender ranks SELL/STORE/BUY/HOLD  (a signal, never an action)
                                         ↓
-  Policy Engine gates: trading right · volume · DAO approval (ADR-0003)
+  Policy Engine gates: device authorization · volume · DAO approval (ADR-0003)
                                         ↓
              executed action → revenue → ERS → experience → retrain
 ```
@@ -215,7 +215,7 @@ without subsidies.
 | 0 | One map, constitution, glossary | — | ✅ done |
 | 1 | Living demo: proofs → AI signals → signed attestation → UI | LIVE widget on the landing | ✅ mostly done (counter paused) |
 | 2 | PoI: ERS economy, leaderboard, commitment digests, ERS loop | leaderboard, MAD-screened rounds | ✅ done (off-chain) |
-| 3 | Closed economic loop: recommender + policy gates + reward | trade simulation, DAO gate | ✅ done (simulation) |
+| 3 | Closed economic loop: recommender + policy gates + reward | action simulation (domain profile), DAO gate | ✅ done (simulation) |
 | 4 | Standard: this paper, conformance, second domain, community | **second domain (logistics) — 50-device pilot, 1,000+ signals/day** | 🔄 in progress |
 
 ---

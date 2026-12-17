@@ -77,9 +77,9 @@ Concrete states and transitions can vary across domains and implementations. The
 Axis Protocol is intentionally **domain‑agnostic**. It does not “know” about:
 
 - energy markets,
-- DeFi and specific token models,
+- specific token models,
 - supply chains,
-- finance, etc.
+- other vertical domains.
 
 Instead, it works in terms of:
 
@@ -112,7 +112,7 @@ The **exact governance mechanisms** are **deployment choices** and are not part 
 | **Data** | On‑chain state | Cryptographically verifiable real‑world events |
 | **Trust** | Consensus over digital state | Identity + verifiable proofs + policies |
 | **Lifecycle** | Token lifecycle | Device / entity lifecycle |
-| **Domain** | Mainly finance / DeFi | Any domain (energy, mobility, logistics, etc.) |
+| **Domain** | Primarily digital-asset networks | Any physical-world domain (energy, mobility, logistics, etc.) |
 | **Governance** | Specific to each network implementation | ADR/RFC process + pluggable governance models |
 
 ---

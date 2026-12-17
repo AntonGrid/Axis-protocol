@@ -88,7 +88,7 @@ Axis Protocol separates concerns into three logical layers:
 
 1. **Device Layer** — physical devices, cryptographic identity, proof generation.
 2. **Protocol Layer** — registration, verification, state management, attestation.
-3. **Application Layer** — domain-specific logic, tokenization, DeFi, etc.
+3. **Application Layer** — domain-specific logic, tokenization, domain applications (e.g. energy, logistics, supply chains).
 
 The **Protocol Layer** is what this specification defines.  
 The **Device Layer** and **Application Layer** are implementation-specific and domain-specific.
